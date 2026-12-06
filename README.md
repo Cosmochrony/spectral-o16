@@ -86,6 +86,8 @@ Remaining work:
   Zenodo record notes instead. The non-reproducible table and figure from v1.1 were dropped from the PDF
   (no current-true content remained to present); `code/` still holds the original compiled figure file
   for reference. No mathematical content changed between v1.1 and v1.2.
+- **v1.3** — removes two citations that attributed non-injectivity to SpectralCapacity (whose version 3.0
+  makes no such claim); non-injectivity is stated as a framework premise. No mathematical content changed.
 
 
 # Repository Structure
