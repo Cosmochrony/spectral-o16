@@ -95,7 +95,7 @@ Remaining work:
 ```text
 paper/
 ├── out/      # Compiled O16 PDF
-├── code/     # Superseded figure from v1.0/v1.0.1 (no generating script; not cited in v1.2's PDF)
+├── code/     # Superseded figure from v1.0/v1.0.1 (no generating script; not cited in the PDF since v1.2)
 ├── tex/      # LaTeX sources
 └── README.md
 ```
